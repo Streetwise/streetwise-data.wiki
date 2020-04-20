@@ -4,7 +4,7 @@ To classify new images, the following process is followed:
 
 1. Obtain data from the crowdsourcing app (CSV)
 2. Perform data cleansing and augmentation
-3. Train the model.
+3. Train the model
 4. Get images to be classified (i.e. From other parts of Switzerland)
 5. Perform the classification
-6. Display results in a map, according to the results obtained.
+6. Display results in a map, according to the results obtained
