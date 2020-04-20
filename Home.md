@@ -2,6 +2,6 @@ Welcome to the sw-data wiki! This is a place where we are starting to document t
 
 * [Image collection](Images)
 * [Data processing](Processing)
-* [Machine learning setup](MachineLearning)
+* [Machine learning setup](Machine Learning)
 * [App integration setup](AppIntegration)
 * [Data quality discussion](DataQuality)
