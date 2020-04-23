@@ -5,7 +5,7 @@ The described model has been implemented using the [Keras API](https://keras.io/
 
 The model is a siamese convolutional network, where the two branches correspond to the architecture of VGG19, pre-trained on [Imagenet](http://www.image-net.org/) [3]. The architecture of the network is the following, and it outputs the probability that the image input in the top branch is safer than the other, and vice-versa.
 
-[[https://github.com/Streetwise/sw-data/blob/master/network_arch.png|Network architecture]]
+[[https://github.com/Streetwise/sw-data/blob/master/network_arch.jpg|Network architecture]]
 
 The training consisted in a warm-up (1 epoch) of the last 4 layers of the network (Conv2D, Conv2D, MaxPool and Dense) with a high learning rate, with the VGG19 branches frozen. This was followed by a 20 epochs training with a lower learning rate (1/1000 of the original), this time with also the last convolutional block of the VGG19 branches set as trainable (the last 5 layers). 
 
