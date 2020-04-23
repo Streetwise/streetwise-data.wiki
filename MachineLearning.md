@@ -9,8 +9,6 @@ The model is a siamese convolutional network, where the two branches correspond 
 
 The training consisted in a warm-up (1 epoch) of the last 4 layers of the network (Conv2D, Conv2D, MaxPool and Dense) with a high learning rate, with the VGG19 branches frozen. This was followed by a 20 epochs training with a lower learning rate (1/1000 of the original), this time with also the last convolutional block of the VGG19 branches set as trainable (the last 5 layers). 
 
-Alternatives to the VGG19 branches are currently being tested (e.g., ResNet50, Xception, Inception, ...).
-
 ## Preliminary Results
 
 An accuracy of 65.5% was obtained on the validation set, with a loss of 0.6400, using a training set composed of 84384 image comparisons (after some data augmentation using images flipping) and a validation set with 10547 image comparisons, each of which containing at least one image that was never seen before in the training set. 
