@@ -14,10 +14,23 @@
 * [API](https://www.flickr.com/services/api/)
 
 ## 360.here
+* Commercial use only.
 
 ## StreetSide
 * No pictures in Switzerland.
 * [API](https://www.bing.com/api/maps/sdk/mapcontrol/isdk/setviewtostreetside)
 
+## OpenStreetCam
+* Less images than Mapillary, similar quality. 
+* [API](https://wiki.openstreetmap.org/wiki/API)
+
 ## Mapilary
 
+* Segmentation API is quite limited, as one has to pay depending on the roads to explore.
+* We could go for code to try to clean the images (e.g., detect blurry images, backlight, etc.)
+
+## Google StreetView
+
+* Street View images can be returned in any size up to 640 x 640 pixel
+* 7 USD per 1000 API calls
+* (a)  No Scraping. Customer will not export, extract, or otherwise scrape Google Maps Content for use outside the Services. For example, Customer will not: (i) pre-fetch, index, store, reshare, or rehost Google Maps Content outside the services; (ii) bulk download Google Maps tiles, Street View images, geocodes, directions, distance matrix results, roads information, places information, elevation values, and time zone details; (iii) copy and save business names, addresses, or user reviews; or (iv) use Google Maps Content with text-to-speech services.
