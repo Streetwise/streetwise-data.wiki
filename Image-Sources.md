@@ -1,4 +1,17 @@
-# Image sources to improve the image quality
+Discussion of alternative data/image sources to improve overall image quality in the Streetwise project.
+
+## Mapillary
+
+This is our initial and preferred provider, with whom we are exploring additional options and strategies, e.g.
+
+* Segmentation API is quite limited, as one has to pay depending on the roads to explore.
+* We could go for code to try to clean the images (e.g., detect blurry images, backlight, etc.)
+
+In our interaction with their engineering team, they mentioned:
+
+1. There is no filter for dark or blurry images. We have future plans to be able to filter by several quality scores we are trying to evaluate with machine learning.
+2. I would think a custom filter could do this but we have nothing automatic. A spatial query for images located beyond a certain distance from known building locations in OpenStreetMap or Swiss Open Data could be the way to go.
+3. You'd have to do a spatial query based on the images being near a motorway geometry but again nothing automatic.
 
 ## Wikimedia
 
@@ -23,17 +36,6 @@
 ## OpenStreetCam
 * Less images than Mapillary, similar quality. 
 * [API](https://wiki.openstreetmap.org/wiki/API)
-
-## Mapillary
-
-* Segmentation API is quite limited, as one has to pay depending on the roads to explore.
-* We could go for code to try to clean the images (e.g., detect blurry images, backlight, etc.)
-
-In our interaction with their engineering team, they mentioned:
-
-1. There is no filter for dark or blurry images. We have future plans to be able to filter by several quality scores we are trying to evaluate with machine learning.
-2. I would think a custom filter could do this but we have nothing automatic. A spatial query for images located beyond a certain distance from known building locations in OpenStreetMap or Swiss Open Data could be the way to go.
-3. You'd have to do a spatial query based on the images being near a motorway geometry but again nothing automatic.
 
 ## Google StreetView
 
