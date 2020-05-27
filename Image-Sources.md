@@ -24,7 +24,7 @@
 * Less images than Mapillary, similar quality. 
 * [API](https://wiki.openstreetmap.org/wiki/API)
 
-## Mapilary
+## Mapillary
 
 * Segmentation API is quite limited, as one has to pay depending on the roads to explore.
 * We could go for code to try to clean the images (e.g., detect blurry images, backlight, etc.)
