@@ -12,6 +12,7 @@ In our interaction with their engineering team, they mentioned:
 1. There is no filter for dark or blurry images. We have future plans to be able to filter by several quality scores we are trying to evaluate with machine learning.
 2. I would think a custom filter could do this but we have nothing automatic. A spatial query for images located beyond a certain distance from known building locations in OpenStreetMap or Swiss Open Data could be the way to go.
 3. You'd have to do a spatial query based on the images being near a motorway geometry but again nothing automatic.
+4. Interest in developing the community in Switzerland (see [SBB case study](https://drive.google.com/file/d/12w-HvBtJ9mCKk3_hAcGz2C5zL2jEWK4c/view) and [Map the Alps](https://blog.mapillary.com/update/2018/09/24/map-the-alps-with-here-and-mapillary.html))
 
 ## Wikimedia
 
@@ -42,3 +43,8 @@ In our interaction with their engineering team, they mentioned:
 * Street View images can be returned in any size up to 640 x 640 pixel
 * 7 USD per 1000 API calls
 * (a)  No Scraping. Customer will not export, extract, or otherwise scrape Google Maps Content for use outside the Services. For example, Customer will not: (i) pre-fetch, index, store, reshare, or rehost Google Maps Content outside the services; (ii) bulk download Google Maps tiles, Street View images, geocodes, directions, distance matrix results, roads information, places information, elevation values, and time zone details; (iii) copy and save business names, addresses, or user reviews; or (iv) use Google Maps Content with text-to-speech services.
+
+# Further reading
+
+- [Discussion on OSM forum](https://forum.openstreetmap.org/viewtopic.php?id=65817)
+- [State of Mapillary](https://www.researchgate.net/publication/338099426_The_State_of_Mapillary_An_Exploratory_Analysis) (2019) Dawei Ma et al
