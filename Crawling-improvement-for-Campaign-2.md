@@ -18,3 +18,5 @@ Based on the implementation of user [imneonizer](https://github.com/imneonizer/H
 As a way of avoiding pictures with high number of vehicles, object identification algorithms were used. The function `def hasVehicles(image_name)` was written using the implementation of [Moses Olafenwa](https://towardsdatascience.com/object-detection-with-10-lines-of-code-d6cb4d86f606). For our case, we decided to detect if an image as cars, trucks, buses, and train, which are considered as vehicles. If an image has more than 3 vehicles, then that image is discarded.  Moreover, the count of vehicles was done only when the probability that it is indeed a vehicle, is greater than 60%. This value was chosen once again on the behavior of a test dataset. 
 
 A number lower than 3 will filter out many more images. And a probability lower than 60% will as well have the same result.
+
+Finally, images meeting the aforementioned criteria were the ones kept and registered in the CSV file.
