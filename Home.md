@@ -6,4 +6,4 @@ Welcome to the Streetwise data wiki! This is a place where we are starting to do
 * [Machine learning setup](MachineLearning)
 * [App integration setup](AppIntegration)
 * [Data quality discussion](DataQuality)
-* [Image Filtering for campaign 2] ()
+* [Image Filtering for campaign 2] (Crawling improvement for Campaign 2)
