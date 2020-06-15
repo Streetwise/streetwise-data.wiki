@@ -1,3 +1,4 @@
+# Image filtering to target requirements of Campaigns
 Given the specific image requirements for the campaign _«In welcher Umgebung würdest du dich lieber aufhalten?»_, an image pre-processing step was followed aiming to improve the image quality. The process consisted of the following main steps:
 
 1. Definition of Geohashes at a lower granulation level.
