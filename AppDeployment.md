@@ -9,7 +9,8 @@ The following deployment steps are involved in a new release of the Streetwise a
 1. Push the release on Heroku from master
 1. Check that the migration has completed
    - `manage.py deploy` command
-1. If not, you need to migrate the database manually
+   - If not, you need to migrate the database manually
+1. Purge the CloudFlare cache.
 1. Download any updates to the campaign data
    - `get_campaign_data.sh`
 1. Run the images command to upload any new data
