@@ -5,5 +5,7 @@ Welcome to the Streetwise data wiki! This is a place where we are starting to do
 * [Data processing](Processing)
 * [Machine learning setup](MachineLearning)
 * [App integration setup](AppIntegration)
+* [Notes on the app's D&E](AppDandE)
 * [Data quality discussion](DataQuality)
-* [Image Filtering for further campaigns](ImageFiltering)
+* [Image filtering for campaigns](ImageFiltering)
+* [Open data publication](OpenData)
