@@ -1,0 +1,1 @@
+This document describes how the information collected in the Streetwise project can be republished in anonymized form as open data.
