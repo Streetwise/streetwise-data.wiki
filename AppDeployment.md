@@ -17,3 +17,29 @@ The following deployment steps are involved in a new release of the Streetwise a
 1. Test the production app
 1. Back up the database again
 1. Shut down unused test environments or dynos
+
+## Scripts
+
+We have a few scripts in the `data` folder for various actions:
+
+**get_campaign_data.sh**
+
+Sets the permissions (ACLs) and downloads latest image database from our bucket.
+
+**get_local_votes.sh**
+
+Collects vote results using `curl` from your local instance.
+
+**get_votes.sh** <url> <apikey>
+
+Collects results from a remote instance.
+
+**set_acls.sh**
+
+Ensures that the images in the buckets are set to public.
+
+## Backups
+
+You can find (and make) backups of the database in the Heroku apps Resources section. For restoring a backup of the data from production to stage, this handy command is available:
+
+`heroku pg:backups:restore streetwise-app::b008 DATABASE_URL --app streetwise-stage`
