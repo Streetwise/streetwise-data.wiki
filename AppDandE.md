@@ -1,1 +1,1 @@
-Notes on the Design and Engineering of the Streetwise app.
+Notes on the Design and Engineering of the Streetwise app can be found at https://github.com/Streetwise/streetwise-app
