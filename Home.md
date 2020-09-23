@@ -9,4 +9,5 @@ Welcome to the Streetwise data wiki! This is a place where we are starting to do
 1. [Notes on the app's D&E](AppDandE)
 1. [Data quality discussion](DataQuality)
 1. [Image filtering for campaigns](ImageFiltering)
+1. [Image Scoring](Image Scoring)
 1. [Open data publication](OpenData)
