@@ -11,4 +11,4 @@ To classify new images, the following process is followed:
 
 # Obtaining data
 
-See also [Voter demographics](Voter demographics).
+See also [Voter demographics](VoterDemographics).
