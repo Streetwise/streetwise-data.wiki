@@ -1,1 +1,9 @@
-This document describes how the information collected in the Streetwise project can be republished in anonymized form as open data.
+This document describes how the information collected in the Streetwise project is republished in anonymized form as open data.
+
+Our goal is to make the results of the analysis available in several forms, accessible to both other developers and end-users. For this we have decided to use the Data Package format from the [Frictionless Data](https://frictionlessdata.io/specs/) specifications, extended by the Cividi team to support geospatial data. We will upload these Data Packages ("Snapshots") to [Gemeindescan](https://gemeindescan.ch), a new portal which makes it easy to visualize open data of this type.
+
+Our publication efforts are organized along municipal boundaries. That is, we have received requests to process and predict the safety and atmosphere scores of a set of over a dozen Swiss towns. We have created a simple automation facility in the form of a Python script at [snapshot-builder](https://github.com/Streetwise/snapshot-builder). We initially wanted to use [DataFlows](https://github.com/datahq/dataflows), but ran into some blockers in our need to use geo-libraries, which we will have to address again later.
+
+The Data Packages are generated from a generic template, to which we add a YAML-formatted specification. In addition to general metadata, the template processed by the script has information for generating a legend and multiple locations from a collection of GeoJSON files generated from the data processing steps for a specific campaign.
+
+We having included support for bounding boxes and point density reduction in order to make the Data Package faster to load in a web browser.
