@@ -6,4 +6,4 @@ Our publication efforts are organized along municipal boundaries. That is, we ha
 
 The Data Packages are generated from a generic template, to which we add a YAML-formatted specification. In addition to general metadata, the template processed by the script has information for generating a legend and multiple locations from a collection of GeoJSON files generated from the data processing steps for a specific campaign.
 
-We having included support for bounding boxes and point density reduction in order to make the Data Package faster to load in a web browser.
+We having included support for bounding boxes and point [density reduction](DensityReduction) in order to make the Data Package faster to load in a web browser.
