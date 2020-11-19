@@ -4,6 +4,8 @@ Note that while our team has already implemented several clustering approaches (
 
 Some alternatives include:
 
-- Hexbinning, e.g. using [matplotlib/pyplot](https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.hexbin.html)
 - [Aggregation with dissolve](https://geopandas.org/aggregation_with_dissolve.html) as supported in GeoPandas
+- Hexbinning, e.g. using [matplotlib/pyplot](https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.hexbin.html)
+- Declarative plotting, such as using [MetPy](https://unidata.github.io/MetPy/latest/startingguide.html#station-plots)
 - Kernel Density Estimate to do spatial smoothing as in the [geoplot.kdeplot](https://residentmario.github.io/geoplot/plot_references/plot_reference.html#kdeplot) package
+- Processing the data externally, e.g. with [GDAL](https://gdal.org/programs/index.html#vector-programs) or [geojson-vt](https://github.com/mapbox/geojson-vt)
