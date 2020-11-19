@@ -1,5 +1,9 @@
 We have implemented a simple density reduction algorithm in our publication of the Gemeindescan-compatible Data Packages. It simply excludes every N'th feature in the geometry. This seems to work adequately in testing, but cannot be expected to provide a homogenous distribution - i.e. areas of the map could be completely cleared instead of reduced with this approach.
 
+![](https://i.imgur.com/KOHCvID.png)
+
+_Screenshot of overlapping original and reduced GeoJSONs in QGIS._
+
 Note that while our team has already implemented several clustering approaches (heatmaps and tiling), we are interested in retaining point-level data and metadata for our use case.
 
 Some alternatives include:
