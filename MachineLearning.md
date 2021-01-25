@@ -7,7 +7,7 @@ The model is a siamese convolutional network, where the two branches correspond 
 
 [[https://github.com/Streetwise/sw-data/blob/master/network_arch.jpg|Network architecture]]
 
-The training consisted in a warm-up (1 epoch) of the last 4 layers of the network (Conv2D, Conv2D, MaxPool and Dense) with a high learning rate, with the VGG19 branches frozen. This was followed by a 20 epochs training with a lower learning rate (1/1000 of the original), this time with also the last convolutional block of the VGG19 branches set as trainable (the last 5 layers). 
+The training consisted in a warm-up and a fine-tuning of the proposed network. In the warm-up phase, the last 4 layers of the network (Conv2D, Conv2D, MaxPool and Dense) were trained with a high learning rate (lr=0.02) and relatively big batch size (batch size = 64), with the VGG19 branches frozen. This was followed by a 20 epochs training of the complete network, including both VGG19 branches, with a lower learning rate (lr=0.000001) and a smaller batch size (batch size = 16).
 
 ## Preliminary Results
 
